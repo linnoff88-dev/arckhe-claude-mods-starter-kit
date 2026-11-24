@@ -1,14 +1,14 @@
-﻿# Claude Mods Starter Kit
+# Claude Mods Starter Kit
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![Claude Mods Starter Kit](guia/assets/banner.jpg)](https://inematds.github.io/claude-mods-starter-kit/guia/)
+[![Claude Mods Starter Kit](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-> Espelho INEMA de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licenÃ§a MIT). Todo o crÃ©dito Ã  Prompt Advisers.
+> Espelho ARCKHÉ de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licenÃ§a MIT). Todo o crÃ©dito Ã  Prompt Advisers.
 
 ## ðŸ“– Guia de uso
 
-Guia completo em portuguÃªs (landing + passo a passo): **https://inematds.github.io/claude-mods-starter-kit/guia/**
+Guia completo em portuguÃªs (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## Deixe o Claude Code com a sua cara
 
@@ -54,7 +54,7 @@ Quer sÃ³ testar? Na pasta do kit, rode `bash scripts/try.sh terminal-pet`. Ele
 - **demo-project/**: um fluxo de login fictÃ­cio para explorar sem usar seu trabalho.
 - **scripts/**: demo temporÃ¡ria, instalar/desativar/desinstalar e checagens.
 - **templates/starter-mod/**: um mod mÃ­nimo para aprender.
-- **guia/**: o guia INEMA em PT, EN e ES.
+- **guia/**: o guia ARCKHÉ em PT, EN e ES.
 
 ## NÃ£o sabe qual mod fazer?
 
@@ -75,8 +75,8 @@ VersÃ£o 1.0.0, conferida com Claude Code 2.1.287 no macOS em 2 de outubro de 2
 
 ## CrÃ©ditos
 
-Projeto comunitÃ¡rio da [Prompt Advisers](https://promptadvisers.com) Â· [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vÃ­nculo com a Anthropic. CÃ³digo MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [INEMA.CLUB](https://inema.club).
+Projeto comunitÃ¡rio da [Prompt Advisers](https://promptadvisers.com) Â· [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vÃ­nculo com a Anthropic. CÃ³digo MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

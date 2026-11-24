@@ -1,14 +1,14 @@
 # Claude Mods Starter Kit
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![Claude Mods Starter Kit](guia/assets/banner-en.jpg)](https://inematds.github.io/claude-mods-starter-kit/guia/en/)
+[![Claude Mods Starter Kit](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
-> INEMA mirror of [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (MIT). All credit to Prompt Advisers.
+> ARCKHÉ mirror of [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (MIT). All credit to Prompt Advisers.
 
-## 📖 Usage guide
+## ðŸ“– Usage guide
 
-Full guide (landing + step by step): **https://inematds.github.io/claude-mods-starter-kit/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/
 
 ## Make Claude Code feel like yours
 
@@ -16,7 +16,7 @@ Full guide (landing + step by step): **https://inematds.github.io/claude-mods-st
 
 A mod is the change you want. A plugin is the package that carries it into Claude Code. Start with a little pet, see your work on a timeline, find the files Claude made, and leave yourself a useful place to resume.
 
-[Start here](START-HERE.md) · [Download the PDF](CLAUDE-MODS-VIEWER-GUIDE.pdf) · [Build your own](guides/BUILD-YOUR-OWN.md) · [Turn everything off](guides/DATA-AND-REMOVAL.md)
+[Start here](START-HERE.md) Â· [Download the PDF](CLAUDE-MODS-VIEWER-GUIDE.pdf) Â· [Build your own](guides/BUILD-YOUR-OWN.md) Â· [Turn everything off](guides/DATA-AND-REMOVAL.md)
 
 ## Your first win
 With Claude Code installed and signed in, run in Terminal:
@@ -39,7 +39,7 @@ Want a temporary trial instead? Download the kit, open Terminal in the extracted
 | [Model Router](guides/06-model-router.md) | Choose a lighter model for helper work. | `/router on` |
 | [Output Tray](guides/07-output-tray.md) | Find the files Claude just made. | `/tray show` |
 | [Changes Receipt](guides/08-changes-receipt.md) | Get a clear list of what changed. | `/receipt on` |
-| [Session Bookmarks](guides/09-session-bookmarks.md) | Leave yourself a useful “come back here” note. | `/bm save Login walkthrough` |
+| [Session Bookmarks](guides/09-session-bookmarks.md) | Leave yourself a useful â€œcome back hereâ€ note. | `/bm save Login walkthrough` |
 | [Auto Handoff](guides/10-auto-handoff.md) | Leave the next chat a useful starting point. | `/autohandoff` |
 
 Each linked guide has a user install, a project install, temporary launch, controls, demo prompt, off switch, limitations and full rebuild specification.
@@ -63,7 +63,7 @@ Release 1.0.0, checked with Claude Code 2.1.287 on macOS, October 2, 2026. These
 
 ## Not sure which mod to build?
 
-The prompt [prompts-extra/find-my-best-claude-mods.md](prompts-extra/find-my-best-claude-mods.md) makes Claude Code interview you, score the mods for how you work and return a top 3 with a first step. It includes 11 ready prompts and one that audits your sessions. Third-party prompt shared as a free guide ([português](prompts-extra/find-my-best-claude-mods.pt.md) · [español](prompts-extra/find-my-best-claude-mods.es.md)).
+The prompt [prompts-extra/find-my-best-claude-mods.md](prompts-extra/find-my-best-claude-mods.md) makes Claude Code interview you, score the mods for how you work and return a top 3 with a first step. It includes 11 ready prompts and one that audits your sessions. Third-party prompt shared as a free guide ([portuguÃªs](prompts-extra/find-my-best-claude-mods.pt.md) Â· [espaÃ±ol](prompts-extra/find-my-best-claude-mods.es.md)).
 
 ## Add several, or turn the kit off
 After adding the marketplace, from the downloaded kit root:
@@ -82,6 +82,6 @@ Then close old sessions. Project/local installs need the same action in the actu
 Open a file in `prompts/`, copy the whole specification, and ask Claude Code to build it in a new folder. Each prompt defines behavior, controls, failure cases and acceptance checks. Run `bash scripts/check.sh` to validate the shipped kit. A strong prompt makes a build clearer; it does not replace testing.
 
 ## Keep learning
-[Early AI Adopters](https://www.skool.com/earlyaidopters/about) · [Prompt Advisers](https://promptadvisers.com)
+[Early AI Adopters](https://www.skool.com/earlyaidopters/about) Â· [Prompt Advisers](https://promptadvisers.com)
 
 Independent community project. Not affiliated with or endorsed by Anthropic. Original mods were built with Claude Code; this distribution and guide were prepared with Codex. MIT-licensed source; see LICENSE. No model subscription or API credit is included.

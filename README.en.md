@@ -1,6 +1,6 @@
 # Claude Mods Starter Kit
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 [![Claude Mods Starter Kit](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
@@ -63,7 +63,7 @@ Release 1.0.0, checked with Claude Code 2.1.287 on macOS, October 2, 2026. These
 
 ## Not sure which mod to build?
 
-The prompt [prompts-extra/find-my-best-claude-mods.md](prompts-extra/find-my-best-claude-mods.md) makes Claude Code interview you, score the mods for how you work and return a top 3 with a first step. It includes 11 ready prompts and one that audits your sessions. Third-party prompt shared as a free guide ([portuguÃªs](prompts-extra/find-my-best-claude-mods.pt.md) Â· [espaÃ±ol](prompts-extra/find-my-best-claude-mods.es.md)).
+The prompt [prompts-extra/find-my-best-claude-mods.md](prompts-extra/find-my-best-claude-mods.md) makes Claude Code interview you, score the mods for how you work and return a top 3 with a first step. It includes 11 ready prompts and one that audits your sessions. Third-party prompt shared as a free guide ([português](prompts-extra/find-my-best-claude-mods.pt.md) Â· [espaê±ol](prompts-extra/find-my-best-claude-mods.es.md)).
 
 ## Add several, or turn the kit off
 After adding the marketplace, from the downloaded kit root:

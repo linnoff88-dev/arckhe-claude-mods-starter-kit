@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Claude Mods Starter Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/)
+[![Claude Mods Starter Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/index.html)
 
 > Espelho ARCKHÉ AI de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licença MIT). Todo o crédito à Prompt Advisers.
 
@@ -75,4 +75,4 @@ Versão 1.0.0, conferida com Claude Code 2.1.287 no macOS em 2 de outubro de 202
 
 ## Créditos
 
-Projeto comunitário da [Prompt Advisers](https://promptadvisers.com) · [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vínculo com a Anthropic. Código MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit).
+Projeto comunitário da [Prompt Advisers](https://promptadvisers.com) · [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vínculo com a Anthropic. Código MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/index.html).

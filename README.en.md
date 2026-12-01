@@ -2,13 +2,13 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Claude Mods Starter Kit](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Claude Mods Starter Kit](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/
 
 > ARCKHÉ mirror of [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (MIT). All credit to Prompt Advisers.
 
 ## ðŸ“– Usage guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/
 
 ## Make Claude Code feel like yours
 

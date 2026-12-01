@@ -1,14 +1,14 @@
 # Claude Mods Starter Kit
 
-**�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Claude Mods Starter Kit](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Claude Mods Starter Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/)
 
-> Espelho ARCKH� de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licença MIT). Todo o crédito à Prompt Advisers.
+> Espelho ARCKHÉ AI de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licença MIT). Todo o crédito à Prompt Advisers.
 
-## �Y"- Guia de uso
+## 📖 Guia de uso
 
-Guia completo em português (landing + passo a passo): **https://linnoff88-dev.github.io/
+Guia completo em português (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/**
 
 ## Deixe o Claude Code com a sua cara
 
@@ -27,9 +27,9 @@ claude plugin marketplace add promptadvisers/claude-mods-starter-kit --scope use
 claude plugin install terminal-pet@claude-mods-kit --scope user
 ```
 
-Abra uma sessêo nova do Claude Code e digite `/pet party`. Para esconder, `/pet off`.
+Abra uma sessão nova do Claude Code e digite `/pet party`. Para esconder, `/pet off`.
 
-Quer só testar? Na pasta do kit, rode `bash scripts/try.sh terminal-pet`. Ele cria uma pasta de demonstraçêo nova; suas configurações de plugin nêo mudam.
+Quer só testar? Na pasta do kit, rode `bash scripts/try.sh terminal-pet`. Ele cria uma pasta de demonstração nova; suas configurações de plugin não mudam.
 
 ## Escolha a mudança
 
@@ -43,7 +43,7 @@ Quer só testar? Na pasta do kit, rode `bash scripts/try.sh terminal-pet`. Ele c
 | [Model Router](guides/06-model-router.md) | Modelo mais leve para os subagentes. | `/router on` |
 | [Output Tray](guides/07-output-tray.md) | Acha os arquivos que o Claude criou. | `/tray show` |
 | [Changes Receipt](guides/08-changes-receipt.md) | Lista clara do que mudou. | `/receipt on` |
-| [Session Bookmarks](guides/09-session-bookmarks.md) | Nota de "volte aqui" para a sessêo. | `/bm save Login walkthrough` |
+| [Session Bookmarks](guides/09-session-bookmarks.md) | Nota de "volte aqui" para a sessão. | `/bm save Login walkthrough` |
 | [Auto Handoff](guides/10-auto-handoff.md) | Ponto de partida para a próxima conversa. | `/autohandoff` |
 
 ## O que tem dentro
@@ -54,9 +54,9 @@ Quer só testar? Na pasta do kit, rode `bash scripts/try.sh terminal-pet`. Ele c
 - **demo-project/**: um fluxo de login fictício para explorar sem usar seu trabalho.
 - **scripts/**: demo temporária, instalar/desativar/desinstalar e checagens.
 - **templates/starter-mod/**: um mod mínimo para aprender.
-- **guia/**: o guia ARCKH� em PT, EN e ES.
+- **guia/**: o guia ARCKHÉ AI em PT, EN e ES.
 
-## Nêo sabe qual mod fazer?
+## Não sabe qual mod fazer?
 
 O prompt [prompts-extra/find-my-best-claude-mods.pt.md](prompts-extra/find-my-best-claude-mods.pt.md) faz o Claude Code te entrevistar, pontuar os mods para o seu jeito de trabalhar e devolver um top 3 com o primeiro passo. Traz 11 prompts prontos e um que audita suas sessões. Prompt de terceiros, divulgado como guia gratuito ([original em inglês](prompts-extra/find-my-best-claude-mods.md) · [español](prompts-extra/find-my-best-claude-mods.es.md)).
 
@@ -71,12 +71,8 @@ Router muda qual modelo trabalha e Handoff grava arquivos e faz uma chamada extr
 
 ## Limites
 
-Versêo 1.0.0, conferida com Claude Code 2.1.287 no macOS em 2 de outubro de 2026. Testes unitários simulam terminal e desktop; nêo é certificaçêo de ponta a ponta. Output Tray abre/mostra arquivos só no macOS. Custos exibidos sêo estimativas. Detalhes em [VERIFICATION.md](VERIFICATION.md).
+Versão 1.0.0, conferida com Claude Code 2.1.287 no macOS em 2 de outubro de 2026. Testes unitários simulam terminal e desktop; não é certificação de ponta a ponta. Output Tray abre/mostra arquivos só no macOS. Custos exibidos são estimativas. Detalhes em [VERIFICATION.md](VERIFICATION.md).
 
 ## Créditos
 
-Projeto comunitário da [Prompt Advisers](https://promptadvisers.com) · [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vínculo com a Anthropic. Código MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [ARCKH� AI](https://ARCKH� AI).
-
----
-
-Projeto adaptado da comunidade ARCKH� TDS - ARCKHÉe
+Projeto comunitário da [Prompt Advisers](https://promptadvisers.com) · [Early AI Adopters](https://www.skool.com/earlyaidopters/about). Sem vínculo com a Anthropic. Código MIT, ver [LICENSE](LICENSE). Guia PT/EN/ES: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit).

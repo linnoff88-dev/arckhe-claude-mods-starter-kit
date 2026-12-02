@@ -1,4 +1,4 @@
-> **Fonte:** prompt de terceiros compartilhado como guia gratuito em um vêÂ­deo sobre mods do Claude Code (escrito para o Claude Code 2.1.287, fontes conferidas em 2 out 2026). Adicionado ao espelho do ARCKHê em 5 out 2026; os links de fonte abaixo foram confirmados e respondem. InglêÂªs: [find-my-best-claude-mods.md](find-my-best-claude-mods.md) êÂ· Espanhol: [find-my-best-claude-mods.es.md](find-my-best-claude-mods.es.md)
+> **Fonte:** prompt de terceiros compartilhado como guia gratuito em um vêÂ­deo sobre mods do Claude Code (escrito para o Claude Code 2.1.287, fontes conferidas em 2 out 2026). Adicionado ao espelho do ARCKHÉ em 5 out 2026; os links de fonte abaixo foram confirmados e respondem. InglêÂªs: [find-my-best-claude-mods.md](find-my-best-claude-mods.md) êÂ· Espanhol: [find-my-best-claude-mods.es.md](find-my-best-claude-mods.es.md)
 
 # Encontre meus melhores Claude Mods: me entreviste e depois faêÂ§a o ranking
 

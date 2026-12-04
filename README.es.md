@@ -2,7 +2,7 @@
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
-[![Claude Mods Starter Kit](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/
+[![Claude Mods Starter Kit](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/guia/)](https://linnoff88-dev.github.io/arckhe-claude-mods-starter-kit/
 
 > Espejo ARCKH� de [promptadvisers/claude-mods-starter-kit](https://github.com/promptadvisers/claude-mods-starter-kit) (licencia MIT). Todo el crédito a Prompt Advisers.
 
